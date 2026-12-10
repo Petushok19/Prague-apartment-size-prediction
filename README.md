@@ -84,12 +84,7 @@ TabPFN performed best, with an average absolute percentage error of 9.08%. Unlik
    pip install jupyter numpy pandas matplotlib seaborn scikit-learn geopandas shapely folium branca requests plotly lightgbm catboost tabpfn torch
    ```
 
-2. Place `appartments_train.csv`, `appartments_test.csv` and the required district boundary files next to the notebook.
-3. Open `prague_apartment_prices.ipynb` and run the cells in order. TabPFN may require a [Prior Labs](https://ux.priorlabs.ai/) account and API token.
 
-The final part of the notebook is intended to retrain the best model on all labelled data and save the predicted prices to `results.csv`. This submission step has not yet been verified.
-
-## Possible improvements
 
 - Tune model hyperparameters.
 - Use cross-validation to check model performance more reliably.
