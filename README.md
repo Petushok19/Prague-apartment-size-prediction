@@ -2,7 +2,7 @@
 
 A Jupyter notebook (`prague_apartment_prices.ipynb`) that predicts apartment prices in Prague from listing data. It covers exploratory analysis, district assignment from GPS coordinates, feature engineering, a comparison of several regression models, and generation of a prediction file for an unseen test set.
 
-Models are compared on a holdout split using **MAPE** (mean absolute percentage error).
+Models are compared using **MAPE** (mean absolute percentage error).
 
 ## Input files
 
