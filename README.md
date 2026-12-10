@@ -1,10 +1,5 @@
 # Prague Apartment Price Prediction
 
-The goal of this project is to predict apartment prices in Prague using machine learning. I use information about the apartments, their location and nearby amenities to compare several regression models and find which one predicts prices best.
-
-## Data and analysis
-# Prague Apartment Price Prediction
-
 A Jupyter notebook (`prague_apartment_prices.ipynb`) that predicts apartment prices in Prague from listing data. It covers exploratory analysis, district assignment from GPS coordinates, feature engineering, a comparison of several regression models, and generation of a prediction file for an unseen test set.
 
 Models are compared on a holdout split using **MAPE** (mean absolute percentage error).
